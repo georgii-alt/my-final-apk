@@ -174,7 +174,7 @@ class ChatApp(MDApp):
         self.msg_box.bind(minimum_height=self.msg_box.setter("height"))
         scroll2.add_widget(self.msg_box)
         lay3.add_widget(scroll2)
-
+ 
         self.inp_lay = MDCard(orientation="horizontal", spacing=5, size_hint_y=None, height=55, padding=5,
                               md_bg_color=(0, 0, 0, 1))
         clip_btn = MDIconButton(icon="paperclip", theme_text_color="Custom", text_color=(0.7, 0.7, 0.75, 1),
